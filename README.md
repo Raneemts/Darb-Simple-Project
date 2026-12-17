@@ -528,3 +528,10 @@ observed hallucinations.
 The project demonstrates the practical application of
 multi-agent collaboration, tool integration, conditional
 routing, and reflection in a customer-support system.
+
+## 19. SDAIA Academy GitHub Repository
+
+This project was developed as part of the Advanced Agentic
+AI Systems Engineering program at SDAIA Academy.
+
+[SDAIA Academy GitHub Repository](https://github.com/SDAIAAcademy)
